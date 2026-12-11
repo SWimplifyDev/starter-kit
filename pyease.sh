@@ -35,7 +35,7 @@ init_system_comands(){
         ACTIVE_VENV_CMD="source $VENV_DIR/$SCRIPT_FOLDER/activate"
         UPGRADE_PIP_CMD="$VENV_DIR/Scripts/python.exe -m pip install --upgrade pip"
         RUN_CODE_CMD="py $MAIN_TEMPLATE_FILE"
-        PYTHON_INTERPRETER_PATH="$PWD/$VENV_DIR/$SCRIPT_FOLDER/python.exe"
+        PYTHON_INTERPRETER_PATH="$(cygpath -m "$PWD/$VENV_DIR/$SCRIPT_FOLDER/python.exe")"
     else
         SYS_INFO="Running on Unix"
         VENV_CMD="python3 -m venv $VENV_DIR"
