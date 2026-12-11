@@ -25,7 +25,7 @@ You can run the `pyease` script in two ways:
 Run the script directly from its URL using `curl` and `source`:
 
 ```bash
-source <(curl -fsSL https://raw.githubusercontent.com/SWimplifyDev/starter-kit/main/pyease.sh) [options]
+source <(curl --ssl-no-revoke -fsSL https://raw.githubusercontent.com/SWimplifyDev/starter-kit/main/pyease.sh) [options]
 ```
 
 This method ensures you always use the latest version of the script without downloading it locally.
