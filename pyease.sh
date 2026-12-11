@@ -9,7 +9,7 @@
 ##################################################################################################
 
 ################## Message Printer #######################
-source <(curl -fsSL https://raw.githubusercontent.com/SWimplifyDev/bash/main/message-printer.sh)
+source <(curl --ssl-no-revoke -fsSL https://raw.githubusercontent.com/SWimplifyDev/bash/main/message-printer.sh)
 # Import Print Functions
 MessagePrinter
 int 
